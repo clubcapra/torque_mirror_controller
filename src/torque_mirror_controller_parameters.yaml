@@ -1,0 +1,21 @@
+torque_mirror_controller:
+  name: {
+    type: string,
+    default_value: "",
+    description: "The name of the virtual joint",
+  }
+  velocity_joint: {
+    type: string,
+    default_value: "",
+    description: "Name of the main joint",
+  }
+  torque_mirrored_joints: {
+    type: string_array,
+    default_value: [],
+    description: "Names of the joints that mirror the main joint",
+  }
+  mirrored_inverted_joints: {
+    type: string_array,
+    default_value: [],
+    description: "Names of the mirrored joints to invert",
+  }

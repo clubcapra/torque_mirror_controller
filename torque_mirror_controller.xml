@@ -1,0 +1,9 @@
+<library path="torque_mirror_controller">
+  <class name="torque_mirror_controller/TorqueMirrorControllerInterface"
+         type="torque_mirror_controller::TorqueMirrorControllerInterface"
+         base_class_type="controller_interface::ChainableControllerInterface">
+    <description>
+      Torque mirror controller interface.
+    </description>
+  </class>
+</library>
